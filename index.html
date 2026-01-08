@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <div class="animals_container" id="animals_container">
+        <div id="animals_content"></div>
+        <div id="settings_container">
+          <h2>GAME SETTINGS BAR</h2>
+          <p>
+            Upgrade the animals energy in market place, change color palletes
+            and enjoyed the game!
+          </p> 
+          <div class="top">
+            <div class="game_block">
+              <h2>Actual Player</h2>
+              <div class="button_design" id="start_game">
+                <div class="inside_button">Start Game</div>
+            </div>
+            </div>
+            <div
+            class="circular-progress"
+            data-inner-circle-color="white"
+            data-percentage="10"
+            data-progress-color="orange"
+            data-bg-color="black"
+              >
+                <div class="inner-circle">
+                  <img src="img/pig.gif" alt="" id="visual_active">
+                </div>
+              </div>
+            </div>
+            <span class="point">Actual coins <i class="fa fa-bitcoin"></i><span id="bitcoin"></span></span>
+            <div class="volume_bar" id="volume_bar">
+              <i class="fa fa-volume-up" id="volume_icon"></i>
+              <input type="range" id="volume_range" />
+            </div>
+          <div id="settings_bar"><div id="color_bar"></div></div>
+          </div>
+        </div>
+    </div>
+    <div class="animals_road_container" id="animals_road_container">
+      <div class="animals_road">
+        <img src="img/bull.gif" alt="" />
+        <div class="animals_road_line"></div>
+        <div class="resultRace"></div>
+      </div>
+      <div class="animals_road">
+        <img src="img/elephant.gif" alt="" />
+        <div class="animals_road_line"></div>
+        <div class="resultRace"></div>
+      </div>
+      <div class="animals_road">
+        <img src="img/tiger.gif" alt="" />
+        <div class="animals_road_line"></div>
+        <div class="resultRace"></div>
+      </div>
+      <div class="animals_road">
+        <img src="img/jaguar.gif" alt="" />
+        <div class="animals_road_line"></div>
+        <div class="resultRace"></div>
+      </div>
+      <div class="finish"></div>
+    </div>
+    <div id="time">3</div>
+    <div id="winner_modal_container">
+      <div class="button_design" id="go_menu">
+        <div class="inside_button">Go To Menu</div>
+      </div>
+      <div class="scene">
+        <div class="place_item">
+          <img src="img/elephant.gif" alt="" />
+          <div class="animal_name">BULL</div>
+          <div class="place" style="--h: 250px">
+            <p class="winCoins">Winner 5 Coins</p>
+            <div class="number" style="--bg: silver">2</div>
+          </div>
+        </div>
+        <div class="place_item">
+          <img src="img/lama.gif" alt="" />
+          <div class="animal_name">JAGUAR</div>
+          <div class="place" style="--h: 300px">
+            <p class="winCoins">Winner 10 Coins</p>
+            <div class="number" style="--bg: gold">1</div>
+          </div>
+        </div>
+        <div class="place_item">
+          <img src="img/donkey.gif" alt="" />
+          <div class="animal_name">LION</div>
+          <div class="place" style="--h: 200px">
+            <p class="winCoins">Winner 3 Coins</p>
+            <div class="number" style="--bg: #cd7f32">3</div>
+          </div>
+        </div>
+        <div class="place_item">
+          <img src="img/jaguar.gif" alt="" />
+          <div class="animal_name">PIG</div>
+          <div class="place" style="--h: 150px">
+            <div class="number" style="--bg: saddlebrown">4</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+   <!-- WELCOME CONTAINER START SECTION -->
+
+   <div id="welcome_container">
+    <div class="overlay">
+      <div class="welcome_load">
+        <div class="loading_bar">
+          <div id="line"></div>
+        </div>
+        <h2 id="loading_percent"></h2>
+      </div>
+      <div class="sound_question" id="sound_question">
+        <h2>DO YOU WANT TO SOUND ?</h2>
+        <i class="fa fa-volume-up"></i>
+          <div class="answers">
+            <div class="button_design" id="yes">
+              <div class="inside_button">YES</div>
+          </div>
+          <div class="button_design" id="no">
+            <div class="inside_button">NO</div>
+        </div>
+          </div>
+      </div>
+    </div>
+  </div>
+  <div class="active_player" id="active_player"><img src="img/pig.gif" alt=""></div>
+  <audio src="audio/startgame.mp3" id="start_game_sound"></audio>
+  
+   <!-- WELCOME CONTAINER END SECTION -->
+   
+    <script src="js/script.js"></script>
+  </body>
+</html>
